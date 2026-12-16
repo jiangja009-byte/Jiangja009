@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffdf9">
+  <meta name="description" content="從台北、東京、巴黎到里斯本，探索保養、彩妝與美髮的日常靈感。">
+  <title>MIRA — 全球美容指南</title>
+  <link rel="preload" href="assets/beauty.png" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.4"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C8 17.6 2 13.2 2 8.3 2 3 9 1 12 6.6 15 1 22 3 22 8.3 22 13.2 16 17.6 12 21Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h20m-7-7 7 7-7 7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a href="./" class="logo">MIRA</a>
+      <nav></nav>
+      <div class="tools">
+        <button id="language"></button>
+        <button id="open-search"></button>
+        <button id="favorites"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="feature" aria-labelledby="headline">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="feature-text">
+          <div class="kicker">THE BEAUTY ATLAS</div>
+          <h1 id="headline"></h1>
+          <p id="intro"></p>
+          <button id="read" class="primary"></button>
+          <div class="pages"></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap collection" id="explore" aria-labelledby="section-title">
+      <div class="row"><h2 id="section-title" tabindex="-1"></h2><button id="all"></button></div>
+      <div id="results" aria-live="polite"></div>
+      <div class="grid"></div>
+    </section>
+  </main>
+  <footer><div class="wrap row"><a href="./" class="logo">MIRA</a><span id="footer-copy"></span></div></footer>
+  <dialog aria-labelledby="dialog-title"><div class="inner"></div></dialog>
+  <div role="status" id="status"></div>
+</body>
+</html>
